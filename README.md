@@ -15,4 +15,12 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0069-sqrtx/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
 <!---LeetCode Topics End-->
