@@ -7,6 +7,7 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0069-sqrtx/) | Easy |
+| [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -19,6 +20,7 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
+| [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
