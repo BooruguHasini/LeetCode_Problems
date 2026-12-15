@@ -25,4 +25,13 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 <!---LeetCode Topics End-->
