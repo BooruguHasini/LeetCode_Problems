@@ -40,4 +40,12 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0191-number-of-1-bits/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
