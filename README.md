@@ -30,10 +30,12 @@ Collection of my Leetcode Problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [3120-count-the-number-of-special-characters-i](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3120-count-the-number-of-special-characters-i](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
