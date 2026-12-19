@@ -23,6 +23,7 @@ Collection of my Leetcode Problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0485-max-consecutive-ones/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 ## Hash Table
