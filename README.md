@@ -7,6 +7,7 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0069-sqrtx/) | Easy |
+| [2843-count-symmetric-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 ## Binary Search
@@ -62,4 +63,8 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2843-count-symmetric-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2843-count-symmetric-integers/) | Easy |
 <!---LeetCode Topics End-->
