@@ -7,6 +7,7 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0069-sqrtx/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2843-count-symmetric-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
@@ -25,6 +26,7 @@ Collection of my Leetcode Problems
 | [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0485-max-consecutive-ones/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 ## Hash Table
@@ -32,6 +34,7 @@ Collection of my Leetcode Problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0001-two-sum/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## String
@@ -42,6 +45,7 @@ Collection of my Leetcode Problems
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
