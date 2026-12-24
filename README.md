@@ -8,6 +8,7 @@ Collection of my Leetcode Problems
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0069-sqrtx/) | Easy |
 | [2235-add-two-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2235-add-two-integers/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [2843-count-symmetric-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
@@ -72,4 +73,8 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2843-count-symmetric-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2843-count-symmetric-integers/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->
