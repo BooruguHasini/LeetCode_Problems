@@ -7,6 +7,7 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0069-sqrtx/) | Easy |
+| [0412-fizz-buzz](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
@@ -42,6 +43,7 @@ Collection of my Leetcode Problems
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0412-fizz-buzz/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Counting
@@ -77,4 +79,8 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2413-smallest-even-multiple](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2413-smallest-even-multiple/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
