@@ -30,6 +30,7 @@ Collection of my Leetcode Problems
 | [0349-intersection-of-two-arrays](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1929-concatenation-of-array](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/1929-concatenation-of-array/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3232-find-if-digit-game-can-be-won](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
@@ -85,4 +86,5 @@ Collection of my Leetcode Problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/0412-fizz-buzz/) | Easy |
+| [1929-concatenation-of-array](https://github.com/BooruguHasini/LeetCode_Problems/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
